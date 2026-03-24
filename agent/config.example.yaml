@@ -1,0 +1,21 @@
+# LogCanoe Agent Configuration
+
+device_id: "device-1"
+
+log_files:
+  - /var/log/syslog
+  - /var/log/auth.log
+
+adx_endpoint: "https://logcanoedevadx.eastus.kusto.windows.net"
+adx_database: "logs"
+
+# Azure AD App Registration credentials (from Terraform output)
+client_id: "<agent-client-id>"
+client_secret: "<agent-client-secret>"
+tenant_id: "<your-tenant-id>"
+
+# Optional overrides (shown with defaults)
+checkpoint_path: "/var/lib/logcanoe/checkpoints.json"
+heartbeat_interval_seconds: 60
+buffer_flush_interval_seconds: 5
+buffer_max_bytes: 65536

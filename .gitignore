@@ -1,0 +1,73 @@
+# Build and vendor directories
+bin/
+obj/
+dist/
+vendor/
+
+# Node modules
+node_modules/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Go workspaces and modules
+go.work
+go.work.sum
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+cover.out
+
+# Frontend build artifacts
+frontend/dist/
+frontend/build/
+.eslintcache
+
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.tfstate.lock.info
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+.classpath
+
+# Environment variables and local configs
+.env
+.env.local
+.env.*.local
+config.yaml
+
+# Azure Functions local runtime files
+backend/local.settings.json
+backend/.funcignore
+
+# Agent checkpoints/state
+*.ckpt
+*.db
+agent/checkpoint.json
+
+# Temporary files
+tmp/
+*.tmp
+*.bak
